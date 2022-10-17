@@ -15,7 +15,9 @@ Firstpass soll es den Nutzern erlauben, ihre Passwörter sicher und einfach abzu
 * Verschiedene Verschlüsselungsarten für das speichern der Passwörter in einer Datenbank
 * Backup der gespeicherten Passwörter (Papierkorb)
 * Anzeigen der Sicherheit der Passwörter bei Eingabe
-* Benachrichtigung zum Ändern eines Passworts setzen können 
+* Benachrichtigung zum Ändern eines Passworts setzen können
+* Text aus Bildern auslesen [Hier](https://www.geeksforgeeks.org/tesseract-ocr-with-java-with-examples/)
+* 2FA [Hier](https://medium.com/@ihorsokolyk/two-factor-authentication-with-java-and-google-authenticator-9d7ea15ffee6)
 * HaveIBeenPwned Integration (erste 5 Zeichen eines Passwort-Hashes werden auf Sicherheit geprüft)
 _* Verschiedene Sprachen (DE, EN, etc.)_
 
