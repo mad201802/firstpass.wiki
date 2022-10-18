@@ -16,3 +16,15 @@
 * JSON Parser
 * API für Kommunikation mit Frontend (Frontend fragt Infos immer bei Backend an)
 * Logik (Sicherheits-Check von Passwörtern, Passwort-Generator, Reminder für Passworterneuerung)
+
+## Frontend (Details)
+
+* Electron Desktopanwendung (Startet den Java Prozess im Hintergrund)
+* Grundlogik für Navigation durch die Seiten und Menüs
+* Kommunikationsschnittstelle mit Java
+
+## Datenbank (Details)
+
+* Single-File-Datenbank wie SQLite
+* Verschlüsselte Datenbank-Datei
+* Speicherort entweder in Programmfolder oder an benutzerdefiniertem Ort
