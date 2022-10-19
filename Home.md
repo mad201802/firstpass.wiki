@@ -1,6 +1,5 @@
 # Was ist FirstPass?
 _Was macht das Programm? Feature Vorstellung below_
-**[DO NOT CLICK ME MICHI](https://www.youtube.com/shorts/-znqD9EdgK0)**
 
 ## Login / Erstellen einer Datenbank
 _Wie kann man sich einloggen? Wie erstelle ich eine neue Datenbank? Wie funktioniert das alles?_
