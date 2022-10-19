@@ -7,7 +7,9 @@ Firstpass soll es den Nutzern erlauben, ihre Passwörter sicher und einfach abzu
 * Eine ausgezeichnete User Experience anzubieten
 
 # Anforderungsanalyse
-
+## Fachliche Anforderungen
+* Nur sichere Passwörter sollen als Master Passwort erstellt werden können
+* Nur sichere Passwörter sollen von dem Passwortgenerator erstellt werden.
 * Anmeldung mit einem Master Passwort
 * Anmeldedaten (Username, Passwort, URL, Notizen, Erstelldatum) hinzufügen/löschen
 * Passwort-Generator für sichere Passwörter (versch. Einstellungen z.B. min. Zeichenanzahl, Sonderzeichen)
@@ -20,6 +22,16 @@ Firstpass soll es den Nutzern erlauben, ihre Passwörter sicher und einfach abzu
 * 2FA [Hier](https://medium.com/@ihorsokolyk/two-factor-authentication-with-java-and-google-authenticator-9d7ea15ffee6)
 * HaveIBeenPwned Integration (erste 5 Zeichen eines Passwort-Hashes werden auf Sicherheit geprüft)
 _* Verschiedene Sprachen (DE, EN, etc.)_
+* Standardlogos für Passworteinträge
+
+## Technische Anforderungen
+* Alle Datenbankeinträge sind verschlüsselt und werden nur beim Client entschlüsselt
+* Die Kommunikation zwischen Frontend und Backend basiert auf einer IPC Pipe
+* ~Validierung der Felder (E-Mail, etc.)~
+
+## Funktionale Anforderungen
+* AES256 für das speichern der Passwörter verwenden
+* SQLite als Datenbankformat in Kombination mit JDBC
 
 # MVP Requirements
 * Erstellen einer Datenbank
