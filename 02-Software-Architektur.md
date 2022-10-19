@@ -17,6 +17,12 @@
 * API für Kommunikation mit Frontend (Frontend fragt Infos immer bei Backend an)
 * Logik (Sicherheits-Check von Passwörtern, Passwort-Generator, Reminder für Passworterneuerung)
 
+## Teilkomponente
+* Interface für die IPC Kommunikation
+* Interface und Factory für Datenbankkommunikation (späteres austauschen gegen voll-verschlüsseltes XML File)
+* Interface und Factory für den Verschlüsselungsalgorithmus
+
+
 ## Frontend (Details)
 
 * Electron Desktopanwendung (Startet den Java Prozess im Hintergrund)
