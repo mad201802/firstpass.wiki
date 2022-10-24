@@ -10,7 +10,7 @@
 
 ## Backend (Details)
 
-* Datenbank-Controller (JDBC)
+* Datenbank-Controller (JDBC) [Nitrite](https://www.dizitart.org/nitrite-database.html)
 * Authentication (LogIn, LogOff, Sessions, ...)
 * Encryption (Key-Management)
 * JSON Parser
