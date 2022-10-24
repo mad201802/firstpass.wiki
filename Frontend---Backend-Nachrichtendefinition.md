@@ -1,10 +1,18 @@
-## Generelle Nachricht Backend --> Frontend
+## Nachrichtentyp Backend --> Frontend
 ```json
 {
     "status": 1,
     "message": "Some message"
     "data": {},
     "error": []
+}
+```
+
+## Nachrichtentyp Frontend --> Backend
+```json
+{
+    "type": "message_type UNLOCK",
+    "data": {}
 }
 ```
 
