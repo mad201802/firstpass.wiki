@@ -40,3 +40,14 @@ _* Verschiedene Sprachen (DE, EN, etc.)_
 * Ein Passwort hinzufügen (inkl. Nutzername und z.B. URL)
 * Kopieren eines Passwortes in die Zwischenablage ohne dieses zu sehen
 * Sicheres abspeichern der Datenbank
+
+## Gruppeneinteilung
+Name | Frontend | Backend
+-------- | -------- | --------
+Alexander Bossert | X | -
+Antonia Herdtner | X | -
+Leonard "Jean" Laise | - | X
+Luca von Kannen | - | X
+Maurice Dolibois | X | X
+Michael Dick | X | X
+Tom Flocken | X | -
