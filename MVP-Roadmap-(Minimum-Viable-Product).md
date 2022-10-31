@@ -21,4 +21,13 @@
 * Demo des CLI
 * Closing Words
 
+| **Präsentationspunkt**    | **Präsentierende** |
+|---------------------------|--------------------|
+| Projektidee + Roadmap     |                    |
+| Figma Click-Dummmy        |                    |
+| Projektstruktur-Übersicht |                    |
+| Aktueller Stand (MVP)     |                    |
+| Demo des CLI              |                    |
+| Closing Words             |                    |
+
 ***
