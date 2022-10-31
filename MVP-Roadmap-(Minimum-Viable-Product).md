@@ -1,4 +1,4 @@
-# Funktionen des MVP
+# Funktionen des MVP (DEADLINE FREITAG `04.11.22`)
 
 ## Frontend
 * Funktionierendes Command Line Interface
