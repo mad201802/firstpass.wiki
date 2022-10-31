@@ -4,7 +4,7 @@
     "status": 1,
     "message": "Some message"
     "data": {},
-    "error": []
+    "errors": []
 }
 ```
 
