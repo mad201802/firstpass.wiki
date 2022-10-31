@@ -24,7 +24,7 @@
 | **Präsentationspunkt**    | **Präsentierende** |
 |---------------------------|--------------------|
 | Projektidee + Roadmap     |                    |
-| Figma Click-Dummmy        |                    |
+| Figma Click-Dummmy        |  Alex                  |
 | Projektstruktur-Übersicht |                    |
 | Aktueller Stand (MVP)     |                    |
 | Demo des CLI              |                    |
