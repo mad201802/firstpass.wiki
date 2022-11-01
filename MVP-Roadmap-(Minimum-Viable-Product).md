@@ -25,7 +25,7 @@
 |---------------------------|--------------------|
 | Projektidee + Roadmap     |                    |
 | Figma Click-Dummmy        |  Alex                  |
-| Projektstruktur-Übersicht |                    |
+| Projektstruktur-Übersicht |           Mike         |
 | Aktueller Stand (MVP)     |                    |
 | Demo des CLI              |                    |
 | Closing Words             |                    |
