@@ -38,3 +38,10 @@ _???_
 # Reflexion
 _Was lief gut? Was lief schlecht?_
 # Authors
+[@Maurice Dolibois](https://github.com/mauricedolibois)
+[@Antonia Herdtner](https://github.com/antooniia)
+[@Alexander Bossert](https://github.com/Alex220701)
+[@Michael Dick](https://github.com/mad201802)
+[@Leonard Laisé](https://github.com/LeoLTM)
+[@Tom Flocken](https://github.com/nlfmt)
+[@Luca von Kannen](https://github.com/lv042)
