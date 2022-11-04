@@ -24,10 +24,10 @@
 | **Präsentationspunkt**    | **Präsentierende** |
 |---------------------------|--------------------|
 | Projektidee + Roadmap     |  Luca              |
-| Figma Click-Dummmy        |  Alex              |
 | Projektstruktur-Übersicht |  Mike              |
 | Aktueller Stand (MVP)     |  Leo               |
 | Demo des CLI              |  Maurice           |
+| Figma Click-Dummmy        |  Alex              |
 | Closing Words             |                    |
 
 ***
