@@ -28,6 +28,6 @@
 | Aktueller Stand (MVP)     |  Leo               |
 | Demo des CLI              |  Maurice           |
 | Figma Click-Dummmy        |  Alex              |
-| Closing Words             |                    Antonia           |
+| Closing Words             |                    Toni              |
 
 ***
