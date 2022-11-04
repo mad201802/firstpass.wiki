@@ -23,7 +23,7 @@
 
 | **Präsentationspunkt**    | **Präsentierende** |
 |---------------------------|--------------------|
-| Projektidee + Roadmap     |                    |
+| Projektidee + Roadmap     |  Luca                  |
 | Figma Click-Dummmy        |  Alex                  |
 | Projektstruktur-Übersicht |           Mike         |
 | Aktueller Stand (MVP)     |                    |
