@@ -27,7 +27,7 @@
 | Figma Click-Dummmy        |  Alex                  |
 | Projektstruktur-Übersicht |           Mike         |
 | Aktueller Stand (MVP)     |                    |
-| Demo des CLI              |                    |
+| Demo des CLI              |                    |Maurice
 | Closing Words             |                    |
 
 ***
