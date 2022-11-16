@@ -2,7 +2,6 @@
 ```json
 {
     "status": 1,
-    "message": "Some message"
     "data": {},
     "errors": []
 }
