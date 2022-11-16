@@ -10,7 +10,7 @@
 - close database (`CLOSE_DB`)
 - shutdown backend (`SHUTDOWN`)
 
-## Technicalities
+## Asynchronous requests
 What happens when the frontend ask for a category, then a pasword strength check?
 - Frontend sends LOAD_CAT, backend begins loading the category from DB.
 - Frontend sends PW_STRENGTH, backend still busy loading category.
@@ -18,7 +18,8 @@ What happens when the frontend ask for a category, then a pasword strength check
 - Frontend is waiting for an answer for LOAD_CAT & PW_STRENGTH, resolves both with answer for LOAD_CAT
 - backend finishes checking password, but answer is ignored by the frontend.
 
-Solution: add an _id to every call so asynchronous calling is possible?
+Solution: add an _id to every call so asynchronous calling is possible? \
+To improve performance, make backend asynchronous, so it can actually load a category and check the strength simultaneosly?
 
 ## Response Structure
 Example for `OPEN_DB` response
