@@ -23,7 +23,7 @@ To improve performance, make backend asynchronous, so it can actually load a cat
 
 ## Response Structure
 Example for `OPEN_DB` response
-```json
+```js
 {
   "error": null,
   "categories": [
@@ -75,7 +75,7 @@ Example for `OPEN_DB` response
 
 ## Request Structure
 
-```json
+```js
 {
   "type": "OPEN_DB",
   "path": "C:/Users/tom/Firstpass/default.kpdb",
