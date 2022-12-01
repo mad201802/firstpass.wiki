@@ -1,7 +1,14 @@
 ## Commands
 - (LIST_DBS) Liste der letzten Datenbanken
 ```
+Request: None
+
+Response:
 {
+    databases: [
+        "C:\\Users\\Alex\\Desktop\\passwords.fpdb",
+        "C:\\Users\\Momo\\Documents\\passwords.fpdb"
+    ]
 }
 ```
 - (CREATE_DB) Erstellt eine neue Datenbank
