@@ -12,7 +12,43 @@ Response:
 }
 ```
 - (CREATE_DB) Erstellt eine neue Datenbank
+```
+Request:
+{
+    filepath: "C:\\Users\\Alex\\Desktop\\passwords.fpdb",
+    masterpassword: "My$ecretMasterpassword"
+}
+
+Response:
+{
+    categories: [
+        {
+            id: 0,
+            name: "Uncategorized"
+        },
+        ...
+    ],
+    entries: [
+        {
+            id: 0,
+            name: "Netflix",
+            username: "max@mustermann.de"
+            password: 16 // Anzahl der Buchstaben??
+        },
+        ....
+    ]
+}
+```
 - (OPEN_DB) Öffnet eine bestehende Datenbank
+```
+Request:
+{
+    filepath: "C:\\Users\\Alex\\Desktop\\passwords.fpdb",
+    masterpassword: "My$ecretMasterpassword"
+}
+
+Response: **_Gleiche wie CREATE_DB_**
+```
 - (CREATE_ENTRY) Erstellt einen neuen Eintrag (Nutzername, Password, URL, Notizen, etc.)
 - (CREATE_CATEGORY) Erstellt eine neue Kategorie
 - (GET_PASSWORD) Lädt ein Passwort von einer bestimmten Eintrag
