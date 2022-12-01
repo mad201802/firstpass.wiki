@@ -1,5 +1,9 @@
 ## Commands
 - (LIST_DBS) Liste der letzten Datenbanken
+```
+{
+}
+```
 - (CREATE_DB) Erstellt eine neue Datenbank
 - (OPEN_DB) Öffnet eine bestehende Datenbank
 - (CREATE_ENTRY) Erstellt einen neuen Eintrag (Nutzername, Password, URL, Notizen, etc.)
