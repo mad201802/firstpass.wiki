@@ -1,14 +1,13 @@
 ## Commands
-- get list of recent database (LIST_DBS)
-- create database (`CREATE_DB`)
-- open database - gibt infos (z.B. braucht noch 2fa), kategorien und passwörter zurück (`OPEN_DB`)
-  - ansonsten load category (`LOAD_CAT`)
-- load password - lädt das passwort selber um es anzuzeigen (`LOAD_PW`)
-- create category (`CREATE_CAT`)
-- create password (`CREATE_PW`)
-- check password strength (`PW_STRENGTH`)
-- close database (`CLOSE_DB`)
-- shutdown backend (`SHUTDOWN`)
+- (LIST_DBS) Liste der letzten Datenbanken
+- (CREATE_DB) Erstellt eine neue Datenbank
+- (OPEN_DB) Öffnet eine bestehende Datenbank
+- (CREATE_ENTRY) Erstellt einen neuen Eintrag (Nutzername, Password, URL, Notizen, etc.)
+- (CREATE_CATEGORY) Erstellt eine neue Kategorie
+- (GET_PASSWORD) Lädt ein Passwort von einer bestimmten Eintrag
+- (CHECK_STREGTH) Checkt die Passwortstärke
+- (CLOSE_DB) Schließt eine Datenbank
+- (SHUTDOWN) Fährt das Backend herunter
 
 ## Asynchronous requests
 What happens when the frontend ask for a category, then a pasword strength check?
