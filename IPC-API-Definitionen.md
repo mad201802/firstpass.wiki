@@ -47,14 +47,93 @@ Request:
     masterpassword: "My$ecretMasterpassword"
 }
 
-Response: **_Gleiche wie CREATE_DB_**
+Response: [Gleiche wie CREATE_DB]
 ```
 - (CREATE_ENTRY) Erstellt einen neuen Eintrag (Nutzername, Password, URL, Notizen, etc.)
+```
+Request:
+{
+    name: "Google Mail",
+    username: "max@mustermann.de",
+    password: "dkq)=F"§NU§)",
+    category_id: 1,
+    url: "https://google.com/",
+    notes: "Das ist ein kleiner Notiz"
+}
+
+Response:
+{
+    id: 0,
+    name: "Google Mail",
+    username: "max@mustermann.de"
+    password: 16 // Anzahl der Buchstaben??
+}
+```
+- (UPDATE_ENTRY) Aktualisiert einen Eintrag (Nutzername, Password, URL, Notizen, etc.)
+```
+Request:
+{
+    id: 0,
+    password: "EinNeuesPassword",
+    notes: "Das ist ein neuer Notiz"
+}
+
+Response:
+{
+    
+    name: "Google Mail",
+    username: "max@mustermann.de"
+    password: 22 // Anzahl der Buchstaben??,
+    notes: "Das ist ein neuer Notiz"
+}
+```
 - (CREATE_CATEGORY) Erstellt eine neue Kategorie
+```
+Request:
+{
+    name: "Online Games"
+}
+
+Response:
+{
+    id: 5,
+    name: "Online Games"
+}
+```
 - (GET_PASSWORD) Lädt ein Passwort von einer bestimmten Eintrag
+```
+Request:
+{
+    entry_id: 5
+}
+
+Response:
+"Plain Text Password"
+```
 - (CHECK_STREGTH) Checkt die Passwortstärke
+```
+Request:
+"Plain Text Password"
+
+Response:
+{
+    strength: 1,
+    description: "WEAK"
+}
+```
 - (CLOSE_DB) Schließt eine Datenbank
+```
+Request: None
+
+Response:
+OK
+
+```
 - (SHUTDOWN) Fährt das Backend herunter
+```
+Request: None
+Response: None
+```
 
 ## Asynchronous requests
 What happens when the frontend ask for a category, then a pasword strength check?
