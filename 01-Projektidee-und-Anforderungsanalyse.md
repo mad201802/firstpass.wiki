@@ -1,6 +1,3 @@
-# Was ist Firstpass
-Firstpass soll es den Nutzern erlauben, ihre Passwörter sicher und einfach abzulegen. Unter anderem bieten wir einen Passwortgenerator an, der automatisch sichere Passwörter generiert. Dieser ist nahtlos in den Manager eingebunden und kann nach belieben konfiguriert werden. Aber nicht nur Nutzername und ein Passwort können abgespeichert werden: Es ist zusätzlich möglich eine URL zu der Website mit abzuspeichern, um einfacher auf diese zu gelangen. Auch kann ein Notiz hinterlassen werden, der selbstverständlich mitverschlüsselt wird. Die Sicherheit der Daten haben bei uns höchste Priorität!
-
 # Needs and Pains
 * Nutzer speichern oft ihre Passwörter im Browser. Das ist höchst unsicher und kann von Angreifern ohne großen Aufwand abgegriffen werden
 * Den Nutzern die Möglichkeit geben ihre Passwörter geordnet und sicher abzuspeichern.
