@@ -1,5 +1,5 @@
 # Was ist FirstPass?
-_Was macht das Programm? Feature Vorstellung below_
+Firstpass ist ein in Java entwickelter Passwordmanager mit einem extrem gutaussehendem GUI (Electron). Es erlaubt dir, deine Passwörter strukturiert und sicher abzuspeichern. Unter anderem ist es möglich, deine Passwörter auf ihre Sicherheit zu testen und neue Passwörter sicher zu generieren.
 
 ## Login / Erstellen einer Datenbank
 _Wie kann man sich einloggen? Wie erstelle ich eine neue Datenbank? Wie funktioniert das alles?_
