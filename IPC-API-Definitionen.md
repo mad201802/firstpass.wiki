@@ -11,7 +11,7 @@ Response:
     ]
 }
 ```
-- (CREATE_DB) Erstellt eine neue Datenbank
+- [ ] (CREATE_DB) Erstellt eine neue Datenbank
 ```
 Request:
 {
@@ -39,7 +39,7 @@ Response:
     ]
 }
 ```
-- (OPEN_DB) Öffnet eine bestehende Datenbank
+- [ ] (OPEN_DB) Öffnet eine bestehende Datenbank
 ```
 Request:
 {
@@ -49,7 +49,7 @@ Request:
 
 Response: [Gleiche wie CREATE_DB]
 ```
-- (CREATE_ENTRY) Erstellt einen neuen Eintrag (Nutzername, Password, URL, Notizen, etc.)
+- [ ] (CREATE_ENTRY) Erstellt einen neuen Eintrag (Nutzername, Password, URL, Notizen, etc.)
 ```
 Request:
 {
@@ -69,7 +69,7 @@ Response:
     password: 16 // Anzahl der Buchstaben??
 }
 ```
-- (UPDATE_ENTRY) Aktualisiert einen Eintrag (Nutzername, Password, URL, Notizen, etc.)
+- [ ] (UPDATE_ENTRY) Aktualisiert einen Eintrag (Nutzername, Password, URL, Notizen, etc.)
 ```
 Request:
 {
@@ -87,7 +87,7 @@ Response:
     notes: "Das ist ein neuer Notiz"
 }
 ```
-- (CREATE_CATEGORY) Erstellt eine neue Kategorie
+- [ ] (CREATE_CATEGORY) Erstellt eine neue Kategorie
 ```
 Request:
 {
@@ -100,7 +100,7 @@ Response:
     name: "Online Games"
 }
 ```
-- (GET_PASSWORD) Lädt ein Passwort von einer bestimmten Eintrag
+- [ ] (GET_PASSWORD) Lädt ein Passwort von einer bestimmten Eintrag
 ```
 Request:
 {
@@ -110,7 +110,7 @@ Request:
 Response:
 "Plain Text Password"
 ```
-- (CHECK_STREGTH) Checkt die Passwortstärke
+- [ ] (CHECK_STREGTH) Checkt die Passwortstärke
 ```
 Request:
 "Plain Text Password"
@@ -121,7 +121,7 @@ Response:
     description: "WEAK"
 }
 ```
-- (CLOSE_DB) Schließt eine Datenbank
+- [ ] (CLOSE_DB) Schließt eine Datenbank
 ```
 Request: None
 
@@ -129,7 +129,7 @@ Response:
 OK
 
 ```
-- (SHUTDOWN) Fährt das Backend herunter
+- [ ] (SHUTDOWN) Fährt das Backend herunter
 ```
 Request: None
 Response: None
