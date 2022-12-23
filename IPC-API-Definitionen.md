@@ -11,7 +11,7 @@ Response:
     ]
 }
 ```
-- [ ] (CREATE_DB) Erstellt eine neue Datenbank
+- [X] (CREATE_DB) Erstellt eine neue Datenbank
 ```
 Request:
 {
