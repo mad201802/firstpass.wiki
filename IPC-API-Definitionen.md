@@ -1,5 +1,5 @@
 ## Commands
-- (LIST_DBS) Liste der letzten Datenbanken
+- [ ] (LIST_DBS) Liste der letzten Datenbanken 
 ```
 Request: None
 
