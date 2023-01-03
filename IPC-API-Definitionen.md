@@ -39,7 +39,7 @@ Response:
     ]
 }
 ```
-- [ ] (OPEN_DB) Öffnet eine bestehende Datenbank
+- [X] (OPEN_DB) Öffnet eine bestehende Datenbank
 ```
 Request:
 {
