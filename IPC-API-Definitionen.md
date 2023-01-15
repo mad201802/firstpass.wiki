@@ -1,5 +1,5 @@
 ## Commands
-- [ ] (LIST_DBS) Liste der letzten Datenbanken 
+- [X] (LIST_RECENT_DBS) Liste der letzten Datenbanken 
 ```
 Request: None
 
@@ -49,7 +49,7 @@ Request:
 
 Response: [Gleiche wie CREATE_DB]
 ```
-- [ ] (CREATE_ENTRY) Erstellt einen neuen Eintrag (Nutzername, Password, URL, Notizen, etc.)
+- [X] (CREATE_ENTRY) Erstellt einen neuen Eintrag (Nutzername, Password, URL, Notizen, etc.)
 ```
 Request:
 {
