@@ -110,7 +110,7 @@ Request:
 Response:
 "Plain Text Password"
 ```
-- [ ] (GET_ENTROPY) Erfragt die Passwort-Entropy beim Backend
+- [x] (GET_ENTROPY) Erfragt die Passwort-Entropy beim Backend
 ```
 Request:
 { 
