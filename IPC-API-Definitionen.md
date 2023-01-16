@@ -115,8 +115,8 @@ Response:
 Request:
 { 
     "data": { 
-              "passwordToCompute": "password"
-            }
+        "passwordToCompute": "password"
+         }
 }
 
 Response:
