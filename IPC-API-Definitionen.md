@@ -113,7 +113,11 @@ Response:
 - [ ] (GET_ENTROPY) Erfragt die Passwort-Entropy beim Backend
 ```
 Request:
-{ "data": { "passwordToCompute": "password"}
+{ 
+    "data": { 
+              "passwordToCompute": "password"
+            }
+}
 
 Response:
 {
