@@ -110,15 +110,14 @@ Request:
 Response:
 "Plain Text Password"
 ```
-- [ ] (CHECK_STREGTH) Checkt die Passwortstärke
+- [ ] (GET_ENTROPY) Erfragt die Passwort-Entropy beim Backend
 ```
 Request:
-"Plain Text Password"
+{ "data": { "passwordToCompute": "password"}
 
 Response:
 {
-    strength: 1,
-    description: "WEAK"
+    entropy: 82.53716
 }
 ```
 - [ ] (CLOSE_DB) Schließt eine Datenbank
