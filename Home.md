@@ -32,6 +32,25 @@ _Füllt man die Felder aus, passt sich der Dateiname sofort automatisch dem eing
 
 ## Passwörter
 _Wo sehe ich meine Passwörter? Welche Informationen kann ich abspeichern?_
+
+### Abspeichern
+
+Um einen neuen Passwort-Eintrag anzulegen, einfach auf den `+ New`-Button klicken.
+ 
+![grafik](https://user-images.githubusercontent.com/44781682/213875340-a7d891cb-ff71-402d-a511-57bcab9b9e83.png)
+
+| Feld | Beschreibung |
+|------|--------------|
+| `Name` | Der Name des neuen Eintrags. |
+| `URL` | Die URL der Website, auf der das Passwort verwendet wird. <br> _Das Icon des Eintrags wird sich automatisch an das der angegebenen Seite anpassen._ |
+| `Username` | Der Username des Accounts. |
+| `Password` | Das Passwort des Accounts.  |
+
+
+> ![badge-info][badge-info]<br>
+> Die Leiste unter dem Passwort-Feld gibt die Stärke des Passworts an, um dich vor zu schwachen Passwörten zu warnen.
+
+
 ## Passwortgenerator
 _Was sind sichere Passwörter? Wie kann man diese generieren_
 
@@ -72,3 +91,8 @@ _Was lief gut? Was lief schlecht?_
 [@Leonard Laisé](https://github.com/LeoLTM)
 [@Tom Flocken](https://github.com/nlfmt)
 [@Luca von Kannen](https://github.com/lv042)
+
+
+
+<!-- JUST FOR VISUALS -->
+[badge-info]: https://github.com/Mqxx/GitHub-Markdown/blob/main/blockquotes/badge/info.svg 'Info'
