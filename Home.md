@@ -27,6 +27,7 @@ _Füllt man die Felder aus, passt sich der Dateiname sofort automatisch dem eing
 
 ![grafik](https://user-images.githubusercontent.com/44781682/213874507-d401bbc8-b9cf-499e-9163-75c87bb7c4ae.png)
 
+Über den Button `Create` wird die Datenbank dann mit den angegeben Optionen erstellt. 
 
 
 ## Passwörter
