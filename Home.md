@@ -77,6 +77,9 @@ Passwörter können per Drag and Drop in andere Kategorien verschoben werden.
 
 Kategorien können über die Icons ✏️ und 🗑️ umbenannt bzw. gelöscht werden. 
 
+## Einstellungen
+_Wo finde ich die Einstellungen? Was kann ich alles einstellen?_
+
 ## Passwortgenerator
 _Was sind sichere Passwörter? Wie kann man diese generieren_
 
