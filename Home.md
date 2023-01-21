@@ -8,7 +8,7 @@ Nach dem Start des Programms hat der Nutzer die Möglichkeit, eine bestehende Da
 
 ![grafik](https://user-images.githubusercontent.com/44781682/213874143-dc46d734-c9e1-40d2-b999-7a80bbb453a6.png)
 
-### Datenbank Laden:
+### Datenbank Laden
 
 Firstpass merkt sich über eine auf dem System gespeicherte Config-Datei im `.json` Format, welche Datenbanken zuletzt geöffnet wurden. Diese werden bei einem Klick ins Textfeld `Select a database...` in einem Drop-Down Menü aufgelistet, um dem Nutzer ein unnötiges Durchklicken seines Dateisystems zu ersparen.
 Man kann entweder eine der vorgeschlagenen Datenbanken wählen, oder über einen Klick auf die `Open File...`-Option einen Datei-Manager öffnen und eine `.fpdb`-Datei wählen.
@@ -68,7 +68,14 @@ Ein Feld wird editierbar, wenn man auf das ✏️-Symbol klickt.
 
 Unten in der Mitte befindet sich ein `Delete`-Button. Über diesen kann der Eintrag entfernt werden.
 
-### 
+### Kategorien
+
+Standardmäßig gibt es nur die Rubrik `Ungetegorized` in der Seitenleiste zur Auswahl. 
+
+Um eine neue Kategorie zu erstellen, einfach auf die Schaltfläche `+` oben links klicken, einen Namen für die neue Kategorie eingeben und anschließend mit `Add` bestätigen. <br>
+Passwörter können per Drag and Drop in andere Kategorien verschoben werden. 
+
+Kategorien können über die Icons ✏️ und 🗑️ umbenannt bzw. gelöscht werden. 
 
 ## Passwortgenerator
 _Was sind sichere Passwörter? Wie kann man diese generieren_
