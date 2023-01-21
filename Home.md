@@ -6,6 +6,8 @@ _Wie kann man sich einloggen? Wie erstelle ich eine neue Datenbank? Wie funktion
 
 Nach dem Start des Programms hat der Nutzer die Möglichkeit, eine bestehende Datenbank zu laden oder eine neue zu erstellen.
 
+![grafik](https://user-images.githubusercontent.com/44781682/213874143-dc46d734-c9e1-40d2-b999-7a80bbb453a6.png)
+
 ### Datenbank Laden:
 
 Firstpass merkt sich, welche Datenbanken zuletzt geöffnet wurden. Diese werden bei einem Klick ins Textfeld in einem Drop-Down Menü aufgelistet, um dem Nutzer ein unnötiges Durchklicken seines Dateisystems zu ersparen.
