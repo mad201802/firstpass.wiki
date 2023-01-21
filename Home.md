@@ -27,11 +27,19 @@ _Füllt man die Felder aus, passt sich der Dateiname sofort automatisch dem eing
 
 ![grafik](https://user-images.githubusercontent.com/44781682/213874507-d401bbc8-b9cf-499e-9163-75c87bb7c4ae.png)
 
-Über den Button `Create` wird die Datenbank dann mit den angegeben Optionen erstellt. 
+Über den Button `Create` wird die Datenbank dann mit den angegeben Merkmalen erstellt. 
 
 
 ## Passwörter
 _Wo sehe ich meine Passwörter? Welche Informationen kann ich abspeichern?_
+
+### Ansehen
+
+Mit einem Klick auf den gewünschten Eintrag gelangt man zu einer Detail-Übersicht des Eintrags.
+<br> Über das Icon 
+![grafik](https://user-images.githubusercontent.com/44781682/213877256-eeb3d844-a62a-46ee-8e42-1231aa2096e5.png)
+ kann man die Werte direkt in die Zwischenablage kopieren.
+
 
 ### Abspeichern
 
@@ -50,6 +58,17 @@ Um einen neuen Passwort-Eintrag anzulegen, einfach auf den `+ New`-Button klicke
 > ![badge-info][badge-info]<br>
 > Die Leiste unter dem Passwort-Feld gibt die Stärke des Passworts an, um dich vor zu schwachen Passwörten zu warnen.
 
+### Ändern
+
+Wählt man einen Eintrag, können alle Felder des Eintrags angepasst werden. 
+Ein Feld wird editierbar, wenn man auf das ✏️-Symbol klickt. 
+<br> Um die vorgenommenen Änderungen zu übernehmen, einfach auf `✔ Apply` klicken.
+
+### Löschen
+
+Unten in der Mitte befindet sich ein `Delete`-Button. Über diesen kann der Eintrag entfernt werden.
+
+### 
 
 ## Passwortgenerator
 _Was sind sichere Passwörter? Wie kann man diese generieren_
@@ -96,3 +115,7 @@ _Was lief gut? Was lief schlecht?_
 
 <!-- JUST FOR VISUALS -->
 [badge-info]: https://github.com/Mqxx/GitHub-Markdown/blob/main/blockquotes/badge/info.svg 'Info'
+[badge-issue]: https://github.com/Mqxx/GitHub-Markdown/blob/main/blockquotes/badge/issue.svg 'Issue'
+[badge-check]: https://github.com/Mqxx/GitHub-Markdown/blob/main/blockquotes/badge/check.svg 'Check'
+[badge-warning]: https://github.com/Mqxx/GitHub-Markdown/blob/main/blockquotes/badge/warning.svg 'Warning'
+[badge-error]: https://github.com/Mqxx/GitHub-Markdown/blob/main/blockquotes/badge/error.svg 'Error'
