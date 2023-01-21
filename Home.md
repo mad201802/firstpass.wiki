@@ -104,6 +104,8 @@ _???_
 ## Softwarearchitektur
 _Link zur Doku_
 
+- [Die Software-Architektur von Firstpass](https://github.com/mad201802/firstpass/wiki/Architektur)
+
 # Known Issues
 _???_
 # Reflexion
