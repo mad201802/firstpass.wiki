@@ -3,6 +3,17 @@ Firstpass soll es den Nutzern erlauben, ihre Passwörter sicher und einfach abzu
 
 ## Login / Erstellen einer Datenbank
 _Wie kann man sich einloggen? Wie erstelle ich eine neue Datenbank? Wie funktioniert das alles?_
+
+Nach dem Start des Programms hat der Nutzer die Möglichkeit, eine bestehende Datenbank zu laden oder eine neue zu erstellen.
+
+### Datenbank Laden:
+
+Firstpass merkt sich, welche Datenbanken zuletzt geöffnet wurden. Diese werden bei einem Klick ins Textfeld in einem Drop-Down Menü aufgelistet, um dem Nutzer ein unnötiges Durchklicken seines Dateisystems zu ersparen.
+Man kann entweder eine der vorgeschlagenen Datenbanken wählen, oder über einen Klick auf den `...`-Button einen Datei-Manager öffnen und eine `.fpdb`-Datei wählen.
+
+Nun muss nur noch das Masterpasswort in das 2. Textfeld eingegeben werden und die Datenbank kann geöffnet werden. 
+
+
 ## Passwörter
 _Wo sehe ich meine Passwörter? Welche Informationen kann ich abspeichern?_
 ## Passwortgenerator
