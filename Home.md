@@ -23,9 +23,7 @@ Die Ansicht wechselt zu:
 
 ![grafik](https://user-images.githubusercontent.com/44781682/213874527-d90c4b79-0d4d-467c-a37a-620f6e5d164b.png)
 
-_Füllt man die Felder aus, passt sich der Dateiname sofort automatisch dem eingegeben Vault-Namen an. Gibt man das Masterpasswort ein, indiziert einem der farbige Balken unten den Textfeldern die Stärke des vergebenen Passworts._
-
-
+_Füllt man die Felder aus, passt sich der Dateiname sofort automatisch dem eingegeben Vault-Namen an. Gibt man das Masterpasswort ein, indiziert einem der farbige Balken unten den Textfeldern die Stärke des vergebenen Passworts. Der grüne ✔ wird zu einem roten ❌, wenn die Passwörter nicht übereinstimmen oder kein Passwort eingetragen wurde._
 
 ![grafik](https://user-images.githubusercontent.com/44781682/213874507-d401bbc8-b9cf-499e-9163-75c87bb7c4ae.png)
 
