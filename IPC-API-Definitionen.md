@@ -1,16 +1,4 @@
-## Commands
-- [X] (LIST_RECENT_DBS) Liste der letzten Datenbanken 
-```
-Request: None
-
-Response:
-{
-    databases: [
-        "C:\\Users\\Alex\\Desktop\\passwords.fpdb",
-        "C:\\Users\\Momo\\Documents\\passwords.fpdb"
-    ]
-}
-```
+## Database
 - [X] (CREATE_DB) Erstellt eine neue Datenbank
 ```
 Request:
@@ -48,6 +36,19 @@ Request:
 }
 
 Response: [Gleiche wie CREATE_DB]
+```
+
+- [X] (LIST_RECENT_DBS) Liste der letzten Datenbanken 
+```
+Request: None
+
+Response:
+{
+    databases: [
+        "C:\\Users\\Alex\\Desktop\\passwords.fpdb",
+        "C:\\Users\\Momo\\Documents\\passwords.fpdb"
+    ]
+}
 ```
 - [X] (CREATE_ENTRY) Erstellt einen neuen Eintrag (Nutzername, Password, URL, Notizen, etc.)
 ```
