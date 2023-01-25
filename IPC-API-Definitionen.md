@@ -3,6 +3,7 @@
 ```
 Request:
 {
+    name: "MyPasswords",
     filepath: "C:\\Users\\Alex\\Desktop\\passwords.fpdb",
     masterpassword: "My$ecretMasterpassword"
 }
@@ -21,7 +22,10 @@ Response:
             id: 0,
             name: "Netflix",
             username: "max@mustermann.de"
-            password: 16 // Anzahl der Buchstaben??
+            password: "************",
+            category: 1,
+            notes: "Some Notes",
+            url: "https://netflix.com/"
         },
         ....
     ]
@@ -44,12 +48,13 @@ Request: None
 
 Response:
 {
-    databases: [
-        "C:\\Users\\Alex\\Desktop\\passwords.fpdb",
-        "C:\\Users\\Momo\\Documents\\passwords.fpdb"
+    recentDBs: [
+        {name: "MyPasswords", filepath: "C:/Users/max/Documents/test.fpdb"}
     ]
 }
 ```
+
+## Entries
 - [X] (CREATE_ENTRY) Erstellt einen neuen Eintrag (Nutzername, Password, URL, Notizen, etc.)
 ```
 Request:
