@@ -12,6 +12,10 @@ Wenn das Backend mit dem Frontend zusammen gestartet wird, wird der IPC Handler 
 
 Im folgenden werden alle Klassen, deren Aufgabe und Zusammenhang erläutert: 
 
+## Config
+@LeoTLM
+### Schemas
+
 ## Database
 ### Drivers
 
