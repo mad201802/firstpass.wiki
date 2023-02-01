@@ -1,35 +1,9 @@
-- Home (Firstpass erklären inkl. Screenshots)
-- Build the app (Wie wird die App gebaut?)
-- Installation (Wie wird Firstpass installiert?)
-- Abgaberelevante Unterlagen
-
 # Git-Workflow
 Unser Workflow ist sehr ähnlich, wenn nicht sogar identisch zu Git-Flow:
 Im Mittelpunkt steht der sogenannte „develop“ Branch, der den aktuellen Stand der Entwicklung abbildet. Neben dem „develop“ Branch ist auch der „main“ Branch von zentraler Bedeutung, dieser repräsentiert fertige Produktversionen.
 Diese beiden Branches sind die einzigen, die beständig sind - also nicht wieder gelöscht werden, nachdem sie ihren Zweck erfüllt haben.
 Kleine Features können direkt am „develop“ Branch entwickelt werden, während größere Features in eigenen Feature Branches auszulagern sind. Beim Zurückführen eines Feature Branches in den „develop“ Branch ist darauf zu achten, dass dieser Branch in der Historie sichtbar bleibt. Aus dem Grund sollte hier kein „rebase“ verwendet werden und bei einem „merge“ sollte die Option „--no-ff“ („No fast forward“) verwendet werden.
 Soll ein Release vorbereitet werden, so wird aus dem „develop“ Branch heraus ein „release“ Branch erstellt, wobei dieser Branch immer noch einen Suffix mit der Versionsnummer im Namen erhält (z. B. „release-1.2“). Auf diesem Branch sollten nur noch Bugfixes vorgenommen werden. Ist die Version bereit zur Veröffentlichung, so wird der „release“ Branch auf den „main“ Branch geführt und dort getaggt
-# Installation und Verwendung
-_Wie kann man das Programm installieren/verwenden? Gibt es eine .jar, etc.?_
-# Dokumentation
-_Wo ist die Dokumentation zu finden? (wahrscheinlich separate Wiki Page)_
 # Technologien
 _Welche Technologien wurden verwendet? (Link zu der Wiki Page)_
-# Anmerkungen in Bezug auf den Bewertungsbogen
-## Kategorien
-_Welche Kategorien haben wir uns ausgesucht?_
-## Anforderungsanalyse
-_Link zur Anforderungsanalyse_
-## Testing
-_Wie wird unsere Applikation getestet? Wo befinden sich die Tests? Unit Tests? E2E Testing? Integration Tests?_
-## Schnittstellen
-_???_
-## Softwarearchitektur
-_Link zur Doku_
 
-- [Die Software-Architektur von Firstpass](https://github.com/mad201802/firstpass/wiki/Architektur)
-
-# Known Issues
-_???_
-# Reflexion
-_Was lief gut? Was lief schlecht?_
