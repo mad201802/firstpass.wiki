@@ -1,2 +1,4 @@
-* Home
-> * Test
+- Home (Firstpass erklären inkl. Screenshots)
+- Build the app (Wie wird die App gebaut?)
+- Installation (Wie wird Firstpass installiert?)
+- Abgaberelevante Unterlagen
